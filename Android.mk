@@ -18,7 +18,7 @@ $(call add-radio-file-sha1-checked,radio/mcupm.img,2bfcdced296c83f0fd86e3c30289d
 $(call add-radio-file-sha1-checked,radio/md1img.img,88437b94dccda9e6f0ca6dc034e6104abd27dd61)
 $(call add-radio-file-sha1-checked,radio/mitee.img,6cba1b10bbb66d9f98ab7b7ea56e7309e47c0a41)
 $(call add-radio-file-sha1-checked,radio/pi_img.img,61d373a9d6a3d6f9aa8580caf4fd1c123536befd)
-$(call add-radio-file-sha1-checked,radio/preloader_raw.img,5e2e817ce1cbceff2cf4dbab42f4a43ee729ace3)
+$(call add-radio-file-sha1-checked,radio/preloader_raw.img,ff34ff34b38f82daf337ac429953f0bde0544526)
 $(call add-radio-file-sha1-checked,radio/scp.img,c53ed7f4f82967ab93ac889d2b0f7e95e529ea5d)
 $(call add-radio-file-sha1-checked,radio/spmfw.img,6f1a5a3cb541fe6e8251238c09254c287db027ab)
 $(call add-radio-file-sha1-checked,radio/sspm.img,8efd7c51f360f1a32da9fac0af92cec583cecb40)
