@@ -11,7 +11,6 @@ $(call add-radio-file-sha1-checked,radio/cam_vpu1.img,4ee0abe5217614172909b6c677
 $(call add-radio-file-sha1-checked,radio/cam_vpu2.img,b69d26cdeefaff471c03adbcc9d40e7fb6076133)
 $(call add-radio-file-sha1-checked,radio/cam_vpu3.img,364021548a2f0c67c0ce5ea1df8281d36bc60f83)
 $(call add-radio-file-sha1-checked,radio/dpm.img,d26b2fe431b0c2646a76c51654243b22786c5bff)
-$(call add-radio-file-sha1-checked,radio/dtbo.img,80a1194a15b9781c4c9c71bcf1d4ad3073d86f45)
 $(call add-radio-file-sha1-checked,radio/gz.img,f1f1b4b4355d0732d291bc5ea352793e670dd3ed)
 $(call add-radio-file-sha1-checked,radio/lk.img,9a6127c79192448c733c7a77cf09be1b1c10a077)
 $(call add-radio-file-sha1-checked,radio/mcupm.img,2bfcdced296c83f0fd86e3c30289d153a39edb9a)
