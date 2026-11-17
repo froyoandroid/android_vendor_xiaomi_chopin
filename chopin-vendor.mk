@@ -6,6 +6,26 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/chopin
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/102_SummerDay.png:$(TARGET_COPY_OUT_VENDOR)/etc/102_SummerDay.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/103_Fantasy.png:$(TARGET_COPY_OUT_VENDOR)/etc/103_Fantasy.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/104_Meet.png:$(TARGET_COPY_OUT_VENDOR)/etc/104_Meet.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/105_WindSing.png:$(TARGET_COPY_OUT_VENDOR)/etc/105_WindSing.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/106_Lost.png:$(TARGET_COPY_OUT_VENDOR)/etc/106_Lost.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/107_Central.png:$(TARGET_COPY_OUT_VENDOR)/etc/107_Central.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/108_NorthernEurope.png:$(TARGET_COPY_OUT_VENDOR)/etc/108_NorthernEurope.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/109_Rome.png:$(TARGET_COPY_OUT_VENDOR)/etc/109_Rome.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/110_BlackGold.png:$(TARGET_COPY_OUT_VENDOR)/etc/110_BlackGold.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/111_GreenOrange.png:$(TARGET_COPY_OUT_VENDOR)/etc/111_GreenOrange.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/112_CyberPunk.png:$(TARGET_COPY_OUT_VENDOR)/etc/112_CyberPunk.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/113_BlackIce.png:$(TARGET_COPY_OUT_VENDOR)/etc/113_BlackIce.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/121_Bleach.png:$(TARGET_COPY_OUT_VENDOR)/etc/121_Bleach.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/122_Thriller.png:$(TARGET_COPY_OUT_VENDOR)/etc/122_Thriller.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/123_TealOrange.png:$(TARGET_COPY_OUT_VENDOR)/etc/123_TealOrange.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/124_JapaneseStyle.png:$(TARGET_COPY_OUT_VENDOR)/etc/124_JapaneseStyle.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/125_Latin.png:$(TARGET_COPY_OUT_VENDOR)/etc/125_Latin.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/126_Fantasy2.png:$(TARGET_COPY_OUT_VENDOR)/etc/126_Fantasy2.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/127_Creamy.png:$(TARGET_COPY_OUT_VENDOR)/etc/127_Creamy.png \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/128_Sepia.png:$(TARGET_COPY_OUT_VENDOR)/etc/128_Sepia.png \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_param/AudioParamOptions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions.xml \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
