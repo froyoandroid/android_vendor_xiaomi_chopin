@@ -122,8 +122,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chopin/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/NT36xxx_MP_Setting_Criteria_5950.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/NT36xxx_MP_Setting_Criteria_5950.csv \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/NT36xxx_MP_Setting_Criteria_5952.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/NT36xxx_MP_Setting_Criteria_5952.csv \
-    vendor/xiaomi/chopin/proprietary/vendor/firmware/RCV-cs35l41-dsp1-spk-cali.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/RCV-cs35l41-dsp1-spk-cali.bin \
-    vendor/xiaomi/chopin/proprietary/vendor/firmware/RCV-cs35l41-dsp1-spk-prot.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/RCV-cs35l41-dsp1-spk-prot.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin-rcv.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin-rcv.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin.wmfw:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-cali-chopin.wmfw \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.wmfw:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.wmfw \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cs35l41-delta-rcv-handsfree.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-delta-rcv-handsfree.txt \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cs35l41-delta-rcv-music.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-delta-rcv-music.txt \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cs35l41-delta-spk-handsfree.txt:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-delta-spk-handsfree.txt \
