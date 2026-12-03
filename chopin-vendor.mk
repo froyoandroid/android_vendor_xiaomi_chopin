@@ -26,7 +26,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chopin/proprietary/vendor/etc/126_Fantasy2.png:$(TARGET_COPY_OUT_VENDOR)/etc/126_Fantasy2.png \
     vendor/xiaomi/chopin/proprietary/vendor/etc/127_Creamy.png:$(TARGET_COPY_OUT_VENDOR)/etc/127_Creamy.png \
     vendor/xiaomi/chopin/proprietary/vendor/etc/128_Sepia.png:$(TARGET_COPY_OUT_VENDOR)/etc/128_Sepia.png \
-    vendor/xiaomi/chopin/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_param/AudioParamOptions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions.xml \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
     vendor/xiaomi/chopin/proprietary/vendor/etc/audio_param/PlaybackACF_AudioParam.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/PlaybackACF_AudioParam.xml \
