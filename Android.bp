@@ -5,6 +5,7 @@
 soong_namespace {
     imports: [
         "hardware/mediatek",
+        "hardware/mediatek/libion_mtk",
         "hardware/xiaomi",
         "vendor/xiaomi/mt6893-common",
     ],
