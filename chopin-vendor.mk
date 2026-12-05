@@ -40,6 +40,7 @@ PRODUCT_PACKAGES += \
     gatekeeper.beanpod \
     bp_kmsetkey_ca \
     android.hardware.keymaster@4.0-service.beanpod \
+    kmsetkey.beanpod \
     vendor.microtrust.hardware.thh@2.0-service \
     teei_daemon \
     libTEECommon \

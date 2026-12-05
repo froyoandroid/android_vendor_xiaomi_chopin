@@ -28,7 +28,7 @@ lyriq device tree, LineageOS 24.0 style). The lyriq blobs live in
 - Kept on disk but NOT referenced on this branch: the gki-porting (4.19-era) blobs under proprietary/
   and radio/. They are the source for later units (touch firmware, cs35l41, camera tuning, MIUI
   services: TODO) and stay untouched on gki-porting.
+- kmsetkey.beanpod (vendor/lib64/hw, hw module of bp_kmsetkey_ca) installed since boot-fix-libs (2026-12-05).
 - TODO: 32-bit TEE libs (vendor/lib, frye question open), MITEE (tee_type=1), soter / mlipay /
-  mtdservice / fidoca / tidaservice / vsimapp, kmsetkey.beanpod.so (hw module of bp_kmsetkey_ca,
-  not in the list yet), keymaster_attestation 1.1.
+  mtdservice / fidoca / tidaservice / vsimapp, keymaster_attestation 1.1.
 - Docs: ~/chopin/docs/2026-12-05-boot-p7-blobs-66.md.
