@@ -2,7 +2,5 @@ service vendor.isee.vsimservice /vendor/bin/vsimd_isee
     class hal
     user system
     group system
+    interface vendor.xiaomi.hardware.vsimapp@1.0::IVSIMService default
     disabled
-
-on property:sys.boot_completed=1 && property:ro.boot.tee_type=2
-    start vendor.isee.vsimservice

@@ -1,7 +1,7 @@
 service vendor.isee.mtdservice-1-2 /vendor/bin/mtd_isee@1.2
     class hal
     group system keystore drmrpc
+    interface vendor.xiaomi.hardware.mtdservice@1.0::IMTService default
+    interface vendor.xiaomi.hardware.mtdservice@1.1::IMTService default
+    interface vendor.xiaomi.hardware.mtdservice@1.2::IMTService default
     disabled
-
-on property:sys.boot_completed=1 && property:ro.boot.tee_type=2
-    start vendor.isee.mtdservice-1-2

@@ -2,7 +2,6 @@ service vendor.isee.mlipay-1-1 /vendor/bin/mlipayd_isee@1.1
     class hal
     user system
     group system
+    interface vendor.xiaomi.hardware.mlipay@1.0::IMlipayService default
+    interface vendor.xiaomi.hardware.mlipay@1.1::IMlipayService default
     disabled
-
-on property:sys.boot_completed=1 && property:ro.boot.tee_type=2
-    start vendor.isee.mlipay-1-1
