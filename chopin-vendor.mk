@@ -53,8 +53,6 @@ PRODUCT_PACKAGES += \
     libthhclient \
     vendor.microtrust.hardware.thh@2.0 \
     wechat.beanpod \
-    libhwm \
-    libhfmanager \
     libksensor \
     libsensor_custom \
     sensors.mt6893

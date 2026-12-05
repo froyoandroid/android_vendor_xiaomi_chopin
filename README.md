@@ -10,12 +10,14 @@ lyriq device tree, LineageOS 24.0 style). The lyriq blobs live in
   gki-porting generated stanzas (no Android build tree on the VPS); a real `setup-makefiles.py` run
   should reproduce them (UNVERIFIED).
 - Blob source: chopin stock vendor V14.0.6.0.TKPMIXM (stock-rom/fs/vendor_a), byte-identical copies.
-- Installed set (boot-fix-libs, 2026-12-05): chopin sensor/NVRAM units libhwm, libhfmanager, libksensor,
+- Installed set (boot-fix-libs, 2026-12-05; boot-ext-libs, 2026-12-06): chopin sensor units libksensor,
   libsensor_custom, sensors.mt6893 and firmware/remoteproc_scp (chopin wins over the lyriq copies, which stay on
   disk unreferenced in vendor/motorola/lyriq-chopin). Android.bp imports namespace vendor/motorola/lyriq-chopin
-  for libnvram, libfile_op and libaedv (lyriq copies, link ABI checked: docs/2026-12-05-boot-fix-libs-66.md);
-  vendor/motorola/lyriq-chopin imports this namespace back for the lyriq consumers (nvram_daemon,
-  sensors.mediatek.V2.0, libhfmanagerwrapper, libcam.utils.sensorprovider).
+  for libhfmanager and libaedv (lyriq copies, link ABI checked: docs/2026-12-06-boot-ext-libs-66.md).
+- TODO(chopin): proprietary/vendor/lib64/libhfmanager.so and libhwm.so (chopin stock) stay on disk but are NOT
+  installed since 2026-12-06: libhfmanager is a frye-approved exception (lyriq's copy matches the 6.6 kernel
+  hf_manager ioctl ABI, chopin's is the 4.14/4.19 one), libhwm went back to lyriq with the rest of the NVRAM unit.
+  Re-enable only together with a chopin sensors/NVRAM stack that matches the kernel.
 - Installed set (P7, 2026-12-05): Microtrust/beanpod TEE only (teei_daemon, keymaster 4.0 beanpod,
   gatekeeper.beanpod, thh 2.0, client libs, init rc, TAs under vendor/thh/ta). Every entry of
   chopin-proprietary-files.txt is listed in Android.bp or chopin-vendor.mk, nothing else is installed.
