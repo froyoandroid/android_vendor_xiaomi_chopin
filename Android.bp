@@ -16795,46 +16795,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmtkcam_grallocutils",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libmtkcam_grallocutils.so",
-            ],
-            shared_libs: [
-                "libgralloc_extra",
-                "liblog",
-                "libutils",
-                "libsync",
-                "libcutils",
-                "libui",
-                "libmtkcam_stdutils",
-                "libmtkcam_ulog",
-                "libhidlbase",
-                "libhardware",
-                "android.hardware.graphics.allocator@2.0",
-                "android.hardware.graphics.allocator@4.0",
-                "android.hardware.graphics.mapper@2.0",
-                "android.hardware.graphics.mapper@4.0",
-                "android.hardware.graphics.common@1.2",
-                "libgralloctypes",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libmtkcam_hwnode",
     owner: "xiaomi",
     strip: {

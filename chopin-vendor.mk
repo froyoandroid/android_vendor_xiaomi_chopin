@@ -846,7 +846,6 @@ PRODUCT_PACKAGES += \
     libmtkcam_featurepolicy \
     libmtkcam_featureutils \
     libmtkcam_fwkutils \
-    libmtkcam_grallocutils \
     libmtkcam_hwnode \
     libmtkcam_hwutils \
     libmtkcam_imgbuf \
