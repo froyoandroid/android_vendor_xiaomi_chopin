@@ -145,6 +145,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chopin/proprietary/vendor/etc/thermal-tgame.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-tgame.conf \
     vendor/xiaomi/chopin/proprietary/vendor/etc/thermal-video.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-video.conf \
     vendor/xiaomi/chopin/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/NT36xxx_MP_Setting_Criteria_5950.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/NT36xxx_MP_Setting_Criteria_5950.csv \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/NT36xxx_MP_Setting_Criteria_5952.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/NT36xxx_MP_Setting_Criteria_5952.csv \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/aw8697_haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin \
