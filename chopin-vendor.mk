@@ -113,4 +113,10 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.vsimapp@1.0 \
     mi_thermald \
     android.hardware.secure_element@1.2-service-mediatek \
-    consumerir.common
+    consumerir.common \
+    fingerprint.fpc_isee.default \
+    fingerprint.goodix.default \
+    libgf_ca \
+    libgf_hal \
+    libgoodixhwfingerprint \
+    vendor.xiaomi.hardware.fx.tunnel@1.0
