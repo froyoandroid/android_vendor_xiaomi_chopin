@@ -149,6 +149,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin-rcv.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.wmfw:$(TARGET_COPY_OUT_VENDOR)/firmware/cirrus/cs35l41-dsp1-spk-prot-chopin.wmfw \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_fw01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_fw01.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_fw02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_fw02.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_mp01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_mp01.bin \
+    vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_mp02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_mp02.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/st21nfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw.bin \
     vendor/xiaomi/chopin/proprietary/vendor/thh/ta/020f0000000000000000000000000000.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/020f0000000000000000000000000000.ta \
