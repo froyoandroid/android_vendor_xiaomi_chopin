@@ -114,4 +114,5 @@ PRODUCT_PACKAGES += \
     mi_thermald \
     android.hardware.secure_element@1.2-service-mediatek \
     vendor.mediatek.hardware.mtkradioex@2.0 \
-    vendor.mediatek.hardware.mtkradioex@3.0
+    vendor.mediatek.hardware.mtkradioex@3.0 \
+    consumerir.common
