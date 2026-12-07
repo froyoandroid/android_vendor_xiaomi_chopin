@@ -156,6 +156,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_mp01.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_mp01.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/novatek_nt36672c_k10a_mp02.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/novatek_nt36672c_k10a_mp02.bin \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/remoteproc_scp:$(TARGET_COPY_OUT_VENDOR)/firmware/remoteproc_scp \
+    vendor/xiaomi/chopin/proprietary/vendor/etc/elliptic_sensor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/elliptic_sensor.xml \
     vendor/xiaomi/chopin/proprietary/vendor/firmware/st21nfc_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/st21nfc_fw.bin \
     vendor/xiaomi/chopin/proprietary/vendor/thh/ta/020f0000000000000000000000000000.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/020f0000000000000000000000000000.ta \
     vendor/xiaomi/chopin/proprietary/vendor/thh/ta/05120000000000000000000000000000.ta:$(TARGET_COPY_OUT_VENDOR)/thh/ta/05120000000000000000000000000000.ta \
@@ -265,7 +266,9 @@ PRODUCT_PACKAGES += \
     vendor.microtrust.hardware.thh@2.0 \
     wechat.beanpod \
     libksensor \
+    libnotifyaudiohal \
     libsensor_custom \
+    sensors.elliptic@2.0 \
     sensors.mt6893 \
     fidoca_isee \
     mlipayd_isee@1.1 \
