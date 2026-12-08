@@ -266,7 +266,6 @@ PRODUCT_PACKAGES += \
     vendor.microtrust.hardware.thh@2.0 \
     wechat.beanpod \
     libksensor \
-    libnotifyaudiohal \
     libsensor_custom \
     sensors.elliptic@2.0 \
     sensors.mt6893 \

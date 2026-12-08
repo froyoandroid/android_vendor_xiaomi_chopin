@@ -513,40 +513,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libnotifyaudiohal",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libnotifyaudiohal.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder",
-                "liblog",
-                "libhidlbase",
-                "libutils",
-                "libcutils",
-                "libxml2",
-                "android.hardware.audio@7.0",
-                "android.hardware.audio.common@7.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libsensor_custom",
     owner: "xiaomi",
     strip: {
