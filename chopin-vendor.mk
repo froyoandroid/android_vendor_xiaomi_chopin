@@ -178,6 +178,7 @@ PRODUCT_PACKAGES += \
     gc02m1sunny_mipi_raw_IdxMgr \
     gc02m1sunny_mipi_raw_tuning \
     android.hardware.camera.provider@2.6-impl-mediatek \
+    sensors.mt6893 \
     vendor.mediatek.hardware.camera.atms@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice@1.1-impl \
     vendor.mediatek.hardware.camera.isphal@1.0-impl \
@@ -749,6 +750,7 @@ PRODUCT_PACKAGES += \
     libmtkisp_metadata \
     librelight_only \
     libsdk_sr \
+    libsensor_custom \
     libstereoinfoaccessor_vsdof \
     libvideofilter_only \
     libvidhance \
