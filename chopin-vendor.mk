@@ -178,6 +178,8 @@ PRODUCT_PACKAGES += \
     gc02m1sunny_mipi_raw_IdxMgr \
     gc02m1sunny_mipi_raw_tuning \
     android.hardware.camera.provider@2.6-impl-mediatek \
+    fingerprint.fpc_isee.default \
+    fingerprint.goodix.default \
     sensors.mt6893 \
     vendor.mediatek.hardware.camera.atms@1.0-impl \
     vendor.mediatek.hardware.camera.bgservice@1.1-impl \
@@ -660,6 +662,8 @@ PRODUCT_PACKAGES += \
     libfeature_rss \
     libfeatureiodrv_mem \
     libfocus \
+    libgf_hal \
+    libgoodixhwfingerprint \
     libheichal \
     libimagebuffer_wrapper \
     libimageio \
