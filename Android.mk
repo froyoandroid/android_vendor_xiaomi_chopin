@@ -6,7 +6,7 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),chopin)
 
-$(call add-radio-file-sha1-checked,radio/audio_dsp.img,9ce2b34d40a45ed50ec1e6961b578316fcdbe786)
+$(call add-radio-file-sha1-checked,radio/audio_dsp.img,6c00f24ca970cbef840d0cddb1634a66326b7962)
 $(call add-radio-file-sha1-checked,radio/cam_vpu1.img,4ee0abe5217614172909b6c677dc26430d0892df)
 $(call add-radio-file-sha1-checked,radio/cam_vpu2.img,b69d26cdeefaff471c03adbcc9d40e7fb6076133)
 $(call add-radio-file-sha1-checked,radio/cam_vpu3.img,364021548a2f0c67c0ce5ea1df8281d36bc60f83)
